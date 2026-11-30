@@ -103,6 +103,8 @@
 - pkg:nuget/NosCore.Packets@6.0.0
 - pkg:nuget/NosCore.Packets@6.1.0
 - pkg:nuget/NosCore.Packets@63.0.0
+- pkg:nuget/NosCore.Packets@67.0.0
+- pkg:nuget/NosCore.Packets@68.0.0
 - pkg:nuget/NosCore.Packets@7.0.0
 - pkg:nuget/NosCore.Packets@7.1.0
 - pkg:nuget/NosCore.Packets@7.2.0
