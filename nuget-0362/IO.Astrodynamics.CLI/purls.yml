@@ -43,3 +43,4 @@
 - pkg:nuget/IO.Astrodynamics.CLI@0.6.5
 - pkg:nuget/IO.Astrodynamics.CLI@0.6.5.1
 - pkg:nuget/IO.Astrodynamics.CLI@0.7.0.1-preview1
+- pkg:nuget/IO.Astrodynamics.CLI@11.0.0
