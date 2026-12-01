@@ -16,3 +16,4 @@
 - pkg:nuget/CasCap.Api.Azure.Storage@1.5.0
 - pkg:nuget/CasCap.Api.Azure.Storage@1.5.1
 - pkg:nuget/CasCap.Api.Azure.Storage@1.5.2
+- pkg:nuget/CasCap.Api.Azure.Storage@1.6.2
