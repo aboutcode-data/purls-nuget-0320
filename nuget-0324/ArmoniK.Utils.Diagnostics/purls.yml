@@ -173,3 +173,5 @@
 - pkg:nuget/ArmoniK.Utils.Diagnostics@0.8.0-flhopefulwright.17.sha.1c38060
 - pkg:nuget/ArmoniK.Utils.Diagnostics@0.8.0-fllucidsaganrcy.15.sha.6229bf5
 - pkg:nuget/ArmoniK.Utils.Diagnostics@0.8.0-renovatemajorgi.3.sha.00da804
+- pkg:nuget/ArmoniK.Utils.Diagnostics@0.8.1-renovatemajordo.1.sha.7afd536
+- pkg:nuget/ArmoniK.Utils.Diagnostics@0.8.1-renovatemajorgi.1.sha.f63d71f
