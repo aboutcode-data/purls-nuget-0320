@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@11.0.188
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@11.0.191
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@11.0.192
+- pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@11.0.198
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@4.0.11
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@4.0.118
 - pkg:nuget/Soenneker.Coinbase.OpenApiClients.Cdp@4.0.129
