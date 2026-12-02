@@ -276,6 +276,7 @@
 - pkg:nuget/TencentCloudSDK.Csip@3.0.1489
 - pkg:nuget/TencentCloudSDK.Csip@3.0.1493
 - pkg:nuget/TencentCloudSDK.Csip@3.0.1536
+- pkg:nuget/TencentCloudSDK.Csip@3.0.1547
 - pkg:nuget/TencentCloudSDK.Csip@3.0.754
 - pkg:nuget/TencentCloudSDK.Csip@3.0.755
 - pkg:nuget/TencentCloudSDK.Csip@3.0.756
