@@ -7,3 +7,5 @@
 - pkg:nuget/Universal.Common.Json@1.4.0
 - pkg:nuget/Universal.Common.Json@1.5.0
 - pkg:nuget/Universal.Common.Json@1.5.1
+- pkg:nuget/Universal.Common.Json@1.9.1
+- pkg:nuget/Universal.Common.Json@2.0.0
