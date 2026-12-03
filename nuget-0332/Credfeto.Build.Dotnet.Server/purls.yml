@@ -18,6 +18,9 @@
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.11.243-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.11.258-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.13.274-main
+- pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.14.290-main
+- pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.14.291-main
+- pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.14.303-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.2.10-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.2.11-main
 - pkg:nuget/Credfeto.Build.Dotnet.Server@0.0.2.12-aot-tool-rid-pa
