@@ -14,3 +14,4 @@
 - pkg:nuget/Niobium.Platform.ServiceBus@3.2.9
 - pkg:nuget/Niobium.Platform.ServiceBus@4.0.55
 - pkg:nuget/Niobium.Platform.ServiceBus@4.2.66
+- pkg:nuget/Niobium.Platform.ServiceBus@4.2.80
