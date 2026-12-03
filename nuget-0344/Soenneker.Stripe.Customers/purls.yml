@@ -11,6 +11,8 @@
 - pkg:nuget/Soenneker.Stripe.Customers@11.0.1297
 - pkg:nuget/Soenneker.Stripe.Customers@11.0.1298
 - pkg:nuget/Soenneker.Stripe.Customers@11.0.1301
+- pkg:nuget/Soenneker.Stripe.Customers@11.0.1305
+- pkg:nuget/Soenneker.Stripe.Customers@11.0.1312
 - pkg:nuget/Soenneker.Stripe.Customers@2.1.1
 - pkg:nuget/Soenneker.Stripe.Customers@2.1.10
 - pkg:nuget/Soenneker.Stripe.Customers@2.1.11

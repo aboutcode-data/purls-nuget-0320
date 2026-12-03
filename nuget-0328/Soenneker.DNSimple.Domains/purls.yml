@@ -8,6 +8,9 @@
 - pkg:nuget/Soenneker.DNSimple.Domains@11.0.644
 - pkg:nuget/Soenneker.DNSimple.Domains@11.0.650
 - pkg:nuget/Soenneker.DNSimple.Domains@11.0.659
+- pkg:nuget/Soenneker.DNSimple.Domains@11.0.664
+- pkg:nuget/Soenneker.DNSimple.Domains@11.0.665
+- pkg:nuget/Soenneker.DNSimple.Domains@11.0.672
 - pkg:nuget/Soenneker.DNSimple.Domains@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Domains@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Domains@3.0.100

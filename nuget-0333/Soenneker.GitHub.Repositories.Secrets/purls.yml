@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@11.0.1295
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@11.0.1296
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@11.0.1298
+- pkg:nuget/Soenneker.GitHub.Repositories.Secrets@11.0.1306
+- pkg:nuget/Soenneker.GitHub.Repositories.Secrets@11.0.1308
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Secrets@3.0.100
