@@ -2,3 +2,9 @@
 - pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@1.0.3
 - pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@1.0.6
 - pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@1.0.8
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@5.0.0
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@5.2.0
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@6.3.0
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@6.5.0
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@6.5.3
+- pkg:nuget/cl2j.FileStorage.Provider.AzureBlobStorage@6.6.1
