@@ -1,3 +1,6 @@
 - pkg:nuget/DotNetDifferentialEvolution@1.0.0
 - pkg:nuget/DotNetDifferentialEvolution@1.1.0
 - pkg:nuget/DotNetDifferentialEvolution@1.1.1
+- pkg:nuget/DotNetDifferentialEvolution@2.0.0
+- pkg:nuget/DotNetDifferentialEvolution@4.0.0
+- pkg:nuget/DotNetDifferentialEvolution@6.0.0
