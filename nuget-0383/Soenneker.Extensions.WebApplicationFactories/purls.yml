@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@11.0.418
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@11.0.424
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@11.0.432
+- pkg:nuget/Soenneker.Extensions.WebApplicationFactories@11.0.435
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@3.0.1
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@3.0.10
 - pkg:nuget/Soenneker.Extensions.WebApplicationFactories@3.0.100
