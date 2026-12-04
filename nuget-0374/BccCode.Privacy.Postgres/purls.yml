@@ -1,0 +1,12 @@
+- pkg:nuget/BccCode.Privacy.Postgres@0.16.0
+- pkg:nuget/BccCode.Privacy.Postgres@0.17.0
+- pkg:nuget/BccCode.Privacy.Postgres@0.30.1
+- pkg:nuget/BccCode.Privacy.Postgres@0.30.2
+- pkg:nuget/BccCode.Privacy.Postgres@11.0.0
+- pkg:nuget/BccCode.Privacy.Postgres@12.0.0
+- pkg:nuget/BccCode.Privacy.Postgres@14.6.1
+- pkg:nuget/BccCode.Privacy.Postgres@14.6.2
+- pkg:nuget/BccCode.Privacy.Postgres@5.0.1
+- pkg:nuget/BccCode.Privacy.Postgres@6.0.0
+- pkg:nuget/BccCode.Privacy.Postgres@6.0.1
+- pkg:nuget/BccCode.Privacy.Postgres@6.0.2
