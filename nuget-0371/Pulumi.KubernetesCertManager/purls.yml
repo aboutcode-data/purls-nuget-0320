@@ -231,3 +231,6 @@
 - pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1795028374
 - pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1795674432
 - pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1796264697
+- pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1796303118
+- pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1796352920
+- pkg:nuget/Pulumi.KubernetesCertManager@0.4.0-alpha.1796353699
