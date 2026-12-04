@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@11.0.212
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@11.0.217
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@11.0.229
+- pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@11.0.244
+- pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@11.0.245
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@4.0.122
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@4.0.128
 - pkg:nuget/Soenneker.Gen.Razor.ImageOptimizer.Avif@4.0.16
