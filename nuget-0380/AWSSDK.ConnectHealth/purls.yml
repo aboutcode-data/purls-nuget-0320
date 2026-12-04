@@ -10,3 +10,4 @@
 - pkg:nuget/AWSSDK.ConnectHealth@4.0.101.5
 - pkg:nuget/AWSSDK.ConnectHealth@4.0.101.7
 - pkg:nuget/AWSSDK.ConnectHealth@4.0.3
+- pkg:nuget/AWSSDK.ConnectHealth@4.1.1.3
