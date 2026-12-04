@@ -1,0 +1,5 @@
+- pkg:nuget/Compze.DocumentDb.PostgreSql@0.1.0-alpha
+- pkg:nuget/Compze.DocumentDb.PostgreSql@0.4.11-alpha
+- pkg:nuget/Compze.DocumentDb.PostgreSql@0.4.3-alpha
+- pkg:nuget/Compze.DocumentDb.PostgreSql@0.4.5-alpha
+- pkg:nuget/Compze.DocumentDb.PostgreSql@0.4.9-alpha
