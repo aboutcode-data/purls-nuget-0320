@@ -137,6 +137,8 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.120
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.1221
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.1238
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.1254
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.1321
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.133
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.15
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.Dapper.Postgres@0.4522.0-alpha.216
