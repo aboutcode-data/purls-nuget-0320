@@ -137,6 +137,7 @@
 - pkg:nuget/StockSharp.Configuration@5.0.226
 - pkg:nuget/StockSharp.Configuration@5.0.23
 - pkg:nuget/StockSharp.Configuration@5.0.232
+- pkg:nuget/StockSharp.Configuration@5.0.233
 - pkg:nuget/StockSharp.Configuration@5.0.24
 - pkg:nuget/StockSharp.Configuration@5.0.25
 - pkg:nuget/StockSharp.Configuration@5.0.26
