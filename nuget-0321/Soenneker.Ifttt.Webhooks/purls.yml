@@ -1,5 +1,9 @@
 - pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.103
 - pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.105
+- pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.110
+- pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.112
+- pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.116
+- pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.117
 - pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.89
 - pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.90
 - pkg:nuget/Soenneker.Ifttt.Webhooks@11.0.94
