@@ -106,4 +106,5 @@
 - pkg:nuget/Cratis.Arc.OpenApi@25.17.1
 - pkg:nuget/Cratis.Arc.OpenApi@25.17.2
 - pkg:nuget/Cratis.Arc.OpenApi@25.18.0
+- pkg:nuget/Cratis.Arc.OpenApi@25.20.1
 - pkg:nuget/Cratis.Arc.OpenApi@25.3.0
