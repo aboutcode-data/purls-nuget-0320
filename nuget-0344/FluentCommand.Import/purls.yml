@@ -6,3 +6,5 @@
 - pkg:nuget/FluentCommand.Import@15.4.4
 - pkg:nuget/FluentCommand.Import@15.4.5
 - pkg:nuget/FluentCommand.Import@15.5.0
+- pkg:nuget/FluentCommand.Import@16.1.2
+- pkg:nuget/FluentCommand.Import@16.1.5
