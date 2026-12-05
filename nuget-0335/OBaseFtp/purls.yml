@@ -6,6 +6,11 @@
 - pkg:nuget/OBaseFtp@26.10.31
 - pkg:nuget/OBaseFtp@26.10.35
 - pkg:nuget/OBaseFtp@26.11.1
+- pkg:nuget/OBaseFtp@26.11.16
+- pkg:nuget/OBaseFtp@26.11.19
+- pkg:nuget/OBaseFtp@26.11.20
+- pkg:nuget/OBaseFtp@26.11.30
+- pkg:nuget/OBaseFtp@26.12.1
 - pkg:nuget/OBaseFtp@26.3.26
 - pkg:nuget/OBaseFtp@26.3.27
 - pkg:nuget/OBaseFtp@26.3.28

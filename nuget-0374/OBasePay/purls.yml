@@ -3,6 +3,10 @@
 - pkg:nuget/OBasePay@26.10.25
 - pkg:nuget/OBasePay@26.10.31
 - pkg:nuget/OBasePay@26.10.35
+- pkg:nuget/OBasePay@26.11.16
+- pkg:nuget/OBasePay@26.11.19
+- pkg:nuget/OBasePay@26.11.30
+- pkg:nuget/OBasePay@26.12.1
 - pkg:nuget/OBasePay@26.8.17
 - pkg:nuget/OBasePay@26.8.27
 - pkg:nuget/OBasePay@26.8.28
