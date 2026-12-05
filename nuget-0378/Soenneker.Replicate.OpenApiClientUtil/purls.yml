@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@11.0.218
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@11.0.221
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@11.0.223
+- pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@11.0.228
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@4.0.101
 - pkg:nuget/Soenneker.Replicate.OpenApiClientUtil@4.0.106
