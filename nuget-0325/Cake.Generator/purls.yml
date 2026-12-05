@@ -13,3 +13,4 @@
 - pkg:nuget/Cake.Generator@5.0.25225.53-beta
 - pkg:nuget/Cake.Generator@5.0.25253.70-beta
 - pkg:nuget/Cake.Generator@5.0.25257.82-beta
+- pkg:nuget/Cake.Generator@7.0.0
