@@ -5,3 +5,4 @@
 - pkg:nuget/Compze.DocumentDb.MySql@0.4.18-alpha
 - pkg:nuget/Compze.DocumentDb.MySql@0.4.3-alpha
 - pkg:nuget/Compze.DocumentDb.MySql@0.4.5-alpha
+- pkg:nuget/Compze.DocumentDb.MySql@0.5.1-alpha
