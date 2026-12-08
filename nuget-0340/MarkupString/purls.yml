@@ -10,5 +10,6 @@
 - pkg:nuget/MarkupString@2.27.0
 - pkg:nuget/MarkupString@2.27.2
 - pkg:nuget/MarkupString@2.28.0
+- pkg:nuget/MarkupString@2.33.0
 - pkg:nuget/MarkupString@2.4.0
 - pkg:nuget/MarkupString@2.8.0
