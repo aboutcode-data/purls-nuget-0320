@@ -2,3 +2,4 @@
 - pkg:nuget/Compze.Teventive.TeventStore.MySql@0.8.0-alpha
 - pkg:nuget/Compze.Teventive.TeventStore.MySql@0.8.10-alpha
 - pkg:nuget/Compze.Teventive.TeventStore.MySql@0.8.15-alpha
+- pkg:nuget/Compze.Teventive.TeventStore.MySql@0.8.18-alpha
