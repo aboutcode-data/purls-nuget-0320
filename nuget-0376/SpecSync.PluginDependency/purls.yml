@@ -77,3 +77,5 @@
 - pkg:nuget/SpecSync.PluginDependency@5.0.0-pre20250821-1
 - pkg:nuget/SpecSync.PluginDependency@5.0.0-pre20251209-1
 - pkg:nuget/SpecSync.PluginDependency@5.5.0-pre20260723-1
+- pkg:nuget/SpecSync.PluginDependency@5.7.0-pre20261207-2
+- pkg:nuget/SpecSync.PluginDependency@5.7.0-pre20261207-3
