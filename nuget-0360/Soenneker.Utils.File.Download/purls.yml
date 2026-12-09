@@ -16,6 +16,8 @@
 - pkg:nuget/Soenneker.Utils.File.Download@11.0.1899
 - pkg:nuget/Soenneker.Utils.File.Download@11.0.1900
 - pkg:nuget/Soenneker.Utils.File.Download@11.0.1901
+- pkg:nuget/Soenneker.Utils.File.Download@11.0.1904
+- pkg:nuget/Soenneker.Utils.File.Download@11.0.1905
 - pkg:nuget/Soenneker.Utils.File.Download@2.1.1
 - pkg:nuget/Soenneker.Utils.File.Download@2.1.10
 - pkg:nuget/Soenneker.Utils.File.Download@2.1.11
