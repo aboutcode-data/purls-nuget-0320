@@ -18,6 +18,7 @@
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@1.8.5
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@10.0.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@12.0.0
+- pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@14.0.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@2.1.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@2.2.0
 - pkg:nuget/ZhileTime.Hope.AspNetCore.Mvc.Dapr.EventBus@2.2.1
