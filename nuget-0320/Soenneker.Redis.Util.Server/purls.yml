@@ -191,6 +191,7 @@
 - pkg:nuget/Soenneker.Redis.Util.Server@11.0.3251
 - pkg:nuget/Soenneker.Redis.Util.Server@11.0.3255
 - pkg:nuget/Soenneker.Redis.Util.Server@11.0.3265
+- pkg:nuget/Soenneker.Redis.Util.Server@11.0.3279
 - pkg:nuget/Soenneker.Redis.Util.Server@2.0.1
 - pkg:nuget/Soenneker.Redis.Util.Server@2.0.179
 - pkg:nuget/Soenneker.Redis.Util.Server@2.0.180
