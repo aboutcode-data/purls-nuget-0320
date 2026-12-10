@@ -14,6 +14,8 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@11.0.835
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@11.0.837
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@11.0.846
+- pkg:nuget/Soenneker.GitHub.Repositories.Pages@11.0.859
+- pkg:nuget/Soenneker.GitHub.Repositories.Pages@11.0.860
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Pages@3.0.100
