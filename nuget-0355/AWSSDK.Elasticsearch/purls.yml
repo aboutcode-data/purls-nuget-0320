@@ -1274,3 +1274,4 @@
 - pkg:nuget/AWSSDK.Elasticsearch@4.0.5
 - pkg:nuget/AWSSDK.Elasticsearch@4.0.5.1
 - pkg:nuget/AWSSDK.Elasticsearch@4.0.7.4
+- pkg:nuget/AWSSDK.Elasticsearch@4.1.1.3
