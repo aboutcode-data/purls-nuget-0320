@@ -205,3 +205,4 @@
 - pkg:nuget/Dos.ORM@9.4.0
 - pkg:nuget/Dos.ORM@9.4.3
 - pkg:nuget/Dos.ORM@9.4.9
+- pkg:nuget/Dos.ORM@9.5.6
