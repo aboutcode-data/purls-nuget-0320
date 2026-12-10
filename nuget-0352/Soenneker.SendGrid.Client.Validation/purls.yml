@@ -15,6 +15,7 @@
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@11.0.2446
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@11.0.2447
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@11.0.2450
+- pkg:nuget/Soenneker.SendGrid.Client.Validation@11.0.2453
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@2.1.1
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@2.1.10
 - pkg:nuget/Soenneker.SendGrid.Client.Validation@2.1.100
