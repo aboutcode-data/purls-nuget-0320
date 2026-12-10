@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.Calendly.HttpClients@11.0.185
 - pkg:nuget/Soenneker.Calendly.HttpClients@11.0.189
 - pkg:nuget/Soenneker.Calendly.HttpClients@11.0.191
+- pkg:nuget/Soenneker.Calendly.HttpClients@11.0.202
 - pkg:nuget/Soenneker.Calendly.HttpClients@4.0.100
 - pkg:nuget/Soenneker.Calendly.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Calendly.HttpClients@4.0.113
