@@ -10,6 +10,7 @@
 - pkg:nuget/Soenneker.Utils.Yaml@11.0.264
 - pkg:nuget/Soenneker.Utils.Yaml@11.0.268
 - pkg:nuget/Soenneker.Utils.Yaml@11.0.283
+- pkg:nuget/Soenneker.Utils.Yaml@11.0.289
 - pkg:nuget/Soenneker.Utils.Yaml@4.0.1
 - pkg:nuget/Soenneker.Utils.Yaml@4.0.111
 - pkg:nuget/Soenneker.Utils.Yaml@4.0.144
