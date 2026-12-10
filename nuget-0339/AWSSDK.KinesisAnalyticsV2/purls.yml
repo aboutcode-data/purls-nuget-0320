@@ -1182,3 +1182,4 @@
 - pkg:nuget/AWSSDK.KinesisAnalyticsV2@4.0.3.11
 - pkg:nuget/AWSSDK.KinesisAnalyticsV2@4.0.3.2
 - pkg:nuget/AWSSDK.KinesisAnalyticsV2@4.0.4.5
+- pkg:nuget/AWSSDK.KinesisAnalyticsV2@4.1.0.5
