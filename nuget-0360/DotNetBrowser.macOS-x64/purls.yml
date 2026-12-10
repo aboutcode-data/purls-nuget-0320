@@ -55,3 +55,4 @@
 - pkg:nuget/DotNetBrowser.macOS-x64@4.3.2
 - pkg:nuget/DotNetBrowser.macOS-x64@4.4.0
 - pkg:nuget/DotNetBrowser.macOS-x64@4.4.1
+- pkg:nuget/DotNetBrowser.macOS-x64@4.6.0
