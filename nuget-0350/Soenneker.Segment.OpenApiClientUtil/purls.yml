@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@11.0.163
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@11.0.172
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@11.0.176
+- pkg:nuget/Soenneker.Segment.OpenApiClientUtil@11.0.184
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@4.0.106
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@4.0.14
 - pkg:nuget/Soenneker.Segment.OpenApiClientUtil@4.0.18
