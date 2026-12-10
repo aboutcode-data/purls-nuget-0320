@@ -170,6 +170,7 @@
 - pkg:nuget/Soenneker.Utils.FileSync@11.0.2108
 - pkg:nuget/Soenneker.Utils.FileSync@11.0.2109
 - pkg:nuget/Soenneker.Utils.FileSync@11.0.2114
+- pkg:nuget/Soenneker.Utils.FileSync@11.0.2123
 - pkg:nuget/Soenneker.Utils.FileSync@2.0.1
 - pkg:nuget/Soenneker.Utils.FileSync@2.0.164
 - pkg:nuget/Soenneker.Utils.FileSync@2.0.165
