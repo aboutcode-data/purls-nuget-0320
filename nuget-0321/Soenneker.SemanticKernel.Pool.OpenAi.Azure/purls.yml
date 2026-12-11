@@ -11,6 +11,9 @@
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.707
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.709
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.711
+- pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.726
+- pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.727
+- pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@11.0.728
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@3.0.1
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@3.0.10
 - pkg:nuget/Soenneker.SemanticKernel.Pool.OpenAi.Azure@3.0.100
