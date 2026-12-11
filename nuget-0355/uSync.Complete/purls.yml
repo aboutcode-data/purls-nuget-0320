@@ -49,6 +49,7 @@
 - pkg:nuget/uSync.Complete@13.2.0
 - pkg:nuget/uSync.Complete@13.2.1
 - pkg:nuget/uSync.Complete@13.2.2
+- pkg:nuget/uSync.Complete@13.4.0
 - pkg:nuget/uSync.Complete@14.0.0-preview001
 - pkg:nuget/uSync.Complete@14.2.0
 - pkg:nuget/uSync.Complete@14.2.1
