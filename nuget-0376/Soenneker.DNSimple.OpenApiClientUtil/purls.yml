@@ -16,6 +16,8 @@
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@11.0.690
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@11.0.691
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@11.0.694
+- pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@11.0.700
+- pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@11.0.701
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@3.0.1
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@3.0.10
 - pkg:nuget/Soenneker.DNSimple.OpenApiClientUtil@3.0.100
