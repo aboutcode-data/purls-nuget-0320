@@ -1200,3 +1200,4 @@
 - pkg:nuget/AWSSDK.DataSync@4.0.9.5
 - pkg:nuget/AWSSDK.DataSync@4.1.0
 - pkg:nuget/AWSSDK.DataSync@4.1.0.5
+- pkg:nuget/AWSSDK.DataSync@4.1.0.6
