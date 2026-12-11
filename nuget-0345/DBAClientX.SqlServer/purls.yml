@@ -1,2 +1,3 @@
 - pkg:nuget/DBAClientX.SqlServer@0.15.0
 - pkg:nuget/DBAClientX.SqlServer@0.3.0
+- pkg:nuget/DBAClientX.SqlServer@1.0.26
