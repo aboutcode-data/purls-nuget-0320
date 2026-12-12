@@ -71,6 +71,7 @@
 - pkg:nuget/uSync.Complete@16.0.6
 - pkg:nuget/uSync.Complete@17.0.0-rc1
 - pkg:nuget/uSync.Complete@17.6.0
+- pkg:nuget/uSync.Complete@17.8.1
 - pkg:nuget/uSync.Complete@18.1.1
 - pkg:nuget/uSync.Complete@8.10.0
 - pkg:nuget/uSync.Complete@8.10.1
