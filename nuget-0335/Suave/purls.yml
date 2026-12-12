@@ -113,3 +113,5 @@
 - pkg:nuget/Suave@3.4.0
 - pkg:nuget/Suave@3.4.0-beta
 - pkg:nuget/Suave@3.4.5
+- pkg:nuget/Suave@4.1.0
+- pkg:nuget/Suave@4.1.1
