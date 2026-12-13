@@ -120,4 +120,5 @@
 - pkg:nuget/Cratis.Arc.EntityFrameworkCore@25.31.2
 - pkg:nuget/Cratis.Arc.EntityFrameworkCore@25.35.0
 - pkg:nuget/Cratis.Arc.EntityFrameworkCore@25.36.0
+- pkg:nuget/Cratis.Arc.EntityFrameworkCore@25.48.0
 - pkg:nuget/Cratis.Arc.EntityFrameworkCore@25.8.4
