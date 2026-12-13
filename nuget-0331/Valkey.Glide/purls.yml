@@ -9,3 +9,4 @@
 - pkg:nuget/Valkey.Glide@0.9.0-rc1
 - pkg:nuget/Valkey.Glide@0.9.0-rc2
 - pkg:nuget/Valkey.Glide@1.1.0
+- pkg:nuget/Valkey.Glide@1.3.0-rc1
