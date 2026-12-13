@@ -145,6 +145,7 @@
 - pkg:nuget/tryAGI.OpenAI@4.2.10
 - pkg:nuget/tryAGI.OpenAI@4.2.11-dev.102
 - pkg:nuget/tryAGI.OpenAI@4.2.11-dev.103
+- pkg:nuget/tryAGI.OpenAI@4.2.11-dev.118
 - pkg:nuget/tryAGI.OpenAI@4.2.11-dev.15
 - pkg:nuget/tryAGI.OpenAI@4.2.11-dev.25
 - pkg:nuget/tryAGI.OpenAI@4.2.11-dev.43
