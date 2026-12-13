@@ -1254,3 +1254,5 @@
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.21.2625-main
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.21.2631-github-token-en
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2639-main
+- pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2640-main
+- pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2641-main
