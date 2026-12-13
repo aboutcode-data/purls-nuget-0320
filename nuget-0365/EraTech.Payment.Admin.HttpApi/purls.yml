@@ -35,3 +35,5 @@
 - pkg:nuget/EraTech.Payment.Admin.HttpApi@2.2.39
 - pkg:nuget/EraTech.Payment.Admin.HttpApi@2.2.45
 - pkg:nuget/EraTech.Payment.Admin.HttpApi@2.2.6
+- pkg:nuget/EraTech.Payment.Admin.HttpApi@2.4.1
+- pkg:nuget/EraTech.Payment.Admin.HttpApi@2.4.2
