@@ -91,3 +91,4 @@
 - pkg:nuget/Serilog.Sinks.File@7.0.0
 - pkg:nuget/Serilog.Sinks.File@7.0.0-dev-02301
 - pkg:nuget/Serilog.Sinks.File@8.0.0-dev-02318
+- pkg:nuget/Serilog.Sinks.File@8.0.1-dev-02524
