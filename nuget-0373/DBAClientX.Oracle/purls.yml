@@ -1,3 +1,4 @@
 - pkg:nuget/DBAClientX.Oracle@0.15.0
 - pkg:nuget/DBAClientX.Oracle@0.3.0
 - pkg:nuget/DBAClientX.Oracle@1.0.26
+- pkg:nuget/DBAClientX.Oracle@1.0.27
