@@ -135,6 +135,7 @@
 - pkg:nuget/CyberFrameword10_Server_V2@24.1.5
 - pkg:nuget/CyberFrameword10_Server_V2@25.0.1
 - pkg:nuget/CyberFrameword10_Server_V2@25.2.3
+- pkg:nuget/CyberFrameword10_Server_V2@25.3.0
 - pkg:nuget/CyberFrameword10_Server_V2@3.0.0
 - pkg:nuget/CyberFrameword10_Server_V2@3.0.1
 - pkg:nuget/CyberFrameword10_Server_V2@3.0.2
