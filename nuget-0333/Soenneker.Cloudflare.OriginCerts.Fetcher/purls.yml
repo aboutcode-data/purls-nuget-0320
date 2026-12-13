@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@11.0.248
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@11.0.256
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@11.0.257
+- pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@11.0.260
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@3.0.2
 - pkg:nuget/Soenneker.Cloudflare.OriginCerts.Fetcher@3.0.3
