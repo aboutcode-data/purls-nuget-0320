@@ -62,3 +62,5 @@
 - pkg:nuget/EraTech.LanguageManagement.HttpApi@2.2.27
 - pkg:nuget/EraTech.LanguageManagement.HttpApi@2.2.39
 - pkg:nuget/EraTech.LanguageManagement.HttpApi@2.2.45
+- pkg:nuget/EraTech.LanguageManagement.HttpApi@2.4.1
+- pkg:nuget/EraTech.LanguageManagement.HttpApi@2.4.2
