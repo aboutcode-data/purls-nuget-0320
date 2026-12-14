@@ -9,4 +9,6 @@
 - pkg:nuget/EraCBS.Banking@1.33.0
 - pkg:nuget/EraCBS.Banking@1.36.0
 - pkg:nuget/EraCBS.Banking@1.36.7
+- pkg:nuget/EraCBS.Banking@1.38.5
+- pkg:nuget/EraCBS.Banking@1.39.1
 - pkg:nuget/EraCBS.Banking@1.6.2
