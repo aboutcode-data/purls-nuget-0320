@@ -1256,3 +1256,6 @@
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2639-main
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2640-main
 - pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2641-main
+- pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2645-main
+- pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2651-main
+- pkg:nuget/FunFair.BuildVersion.Detection@6.2.22.2652-main
