@@ -28,3 +28,5 @@
 - pkg:nuget/Webority.Ai.Foundry@0.74.1-preview.1
 - pkg:nuget/Webority.Ai.Foundry@0.76.0-preview.1
 - pkg:nuget/Webority.Ai.Foundry@0.77.0-preview.1
+- pkg:nuget/Webority.Ai.Foundry@0.79.0-preview.1
+- pkg:nuget/Webority.Ai.Foundry@0.79.1-preview.1
