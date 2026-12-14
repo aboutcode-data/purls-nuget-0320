@@ -22,6 +22,9 @@
 - pkg:nuget/Soenneker.GitHub.FileStore@11.0.887
 - pkg:nuget/Soenneker.GitHub.FileStore@11.0.896
 - pkg:nuget/Soenneker.GitHub.FileStore@11.0.901
+- pkg:nuget/Soenneker.GitHub.FileStore@11.0.907
+- pkg:nuget/Soenneker.GitHub.FileStore@11.0.909
+- pkg:nuget/Soenneker.GitHub.FileStore@11.0.911
 - pkg:nuget/Soenneker.GitHub.FileStore@3.0.1
 - pkg:nuget/Soenneker.GitHub.FileStore@3.0.10
 - pkg:nuget/Soenneker.GitHub.FileStore@3.0.100
