@@ -27,3 +27,4 @@
 - pkg:nuget/Hexalith.EventStore.RestApi.Generators@3.99.0
 - pkg:nuget/Hexalith.EventStore.RestApi.Generators@5.0.1
 - pkg:nuget/Hexalith.EventStore.RestApi.Generators@5.5.1
+- pkg:nuget/Hexalith.EventStore.RestApi.Generators@7.0.0
