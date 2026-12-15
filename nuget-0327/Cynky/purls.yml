@@ -51,6 +51,7 @@
 - pkg:nuget/Cynky@2.10.1
 - pkg:nuget/Cynky@2.11.27
 - pkg:nuget/Cynky@2.12.16
+- pkg:nuget/Cynky@2.12.19
 - pkg:nuget/Cynky@2.12.2
 - pkg:nuget/Cynky@2.2.0
 - pkg:nuget/Cynky@2.2.1
