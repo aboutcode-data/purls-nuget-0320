@@ -232,3 +232,4 @@
 - pkg:nuget/Vortice.XInput@3.7.4-beta
 - pkg:nuget/Vortice.XInput@3.7.5-beta
 - pkg:nuget/Vortice.XInput@3.7.6-beta
+- pkg:nuget/Vortice.XInput@3.9.0
