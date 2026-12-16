@@ -7,3 +7,6 @@
 - pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.53
 - pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.64
 - pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.66
+- pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.84
+- pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.89
+- pkg:nuget/Soenneker.Anthropic.OpenApiClientUtil@11.0.91
