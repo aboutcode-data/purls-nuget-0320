@@ -45,6 +45,9 @@
 - pkg:nuget/Soenneker.Flywheel.Core@11.0.696
 - pkg:nuget/Soenneker.Flywheel.Core@11.0.697
 - pkg:nuget/Soenneker.Flywheel.Core@11.0.699
+- pkg:nuget/Soenneker.Flywheel.Core@11.0.742
+- pkg:nuget/Soenneker.Flywheel.Core@11.0.743
+- pkg:nuget/Soenneker.Flywheel.Core@11.0.745
 - pkg:nuget/Soenneker.Flywheel.Core@4.0.14
 - pkg:nuget/Soenneker.Flywheel.Core@5.0.103
 - pkg:nuget/Soenneker.Flywheel.Core@5.0.106
