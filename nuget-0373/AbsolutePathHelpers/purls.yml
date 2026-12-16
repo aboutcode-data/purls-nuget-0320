@@ -105,6 +105,7 @@
 - pkg:nuget/AbsolutePathHelpers@0.3.157%2Bbuild.20261026235915.5efbe09
 - pkg:nuget/AbsolutePathHelpers@0.3.16%2Bbuild.20250923232147.2d6c821
 - pkg:nuget/AbsolutePathHelpers@0.3.17%2Bbuild.20250930000327.87c90fd
+- pkg:nuget/AbsolutePathHelpers@0.3.171%2Bbuild.20261215235741.ba54ae3
 - pkg:nuget/AbsolutePathHelpers@0.3.2%2Bbuild.20250805232309.df8c722
 - pkg:nuget/AbsolutePathHelpers@0.3.24%2Bbuild.20251013231809.f7058af
 - pkg:nuget/AbsolutePathHelpers@0.3.33%2Bbuild.20251125234653.a02d26e
