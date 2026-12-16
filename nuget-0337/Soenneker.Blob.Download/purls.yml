@@ -336,6 +336,8 @@
 - pkg:nuget/Soenneker.Blob.Download@11.0.3799
 - pkg:nuget/Soenneker.Blob.Download@11.0.3800
 - pkg:nuget/Soenneker.Blob.Download@11.0.3804
+- pkg:nuget/Soenneker.Blob.Download@11.0.3811
+- pkg:nuget/Soenneker.Blob.Download@11.0.3814
 - pkg:nuget/Soenneker.Blob.Download@2.0.1
 - pkg:nuget/Soenneker.Blob.Download@2.0.2
 - pkg:nuget/Soenneker.Blob.Download@2.0.3
