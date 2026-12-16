@@ -10,6 +10,7 @@
 - pkg:nuget/ShowdownReplayScouter.Core@1.12.1
 - pkg:nuget/ShowdownReplayScouter.Core@1.12.2
 - pkg:nuget/ShowdownReplayScouter.Core@1.13.0
+- pkg:nuget/ShowdownReplayScouter.Core@1.16.0
 - pkg:nuget/ShowdownReplayScouter.Core@1.2.0
 - pkg:nuget/ShowdownReplayScouter.Core@1.2.1
 - pkg:nuget/ShowdownReplayScouter.Core@1.2.2
