@@ -872,3 +872,4 @@
 - pkg:nuget/AWSSDK.LexModelsV2@4.0.6.7
 - pkg:nuget/AWSSDK.LexModelsV2@4.0.7.3
 - pkg:nuget/AWSSDK.LexModelsV2@4.0.8.4
+- pkg:nuget/AWSSDK.LexModelsV2@4.1.100
