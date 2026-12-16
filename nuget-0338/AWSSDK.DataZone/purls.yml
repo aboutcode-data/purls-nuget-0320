@@ -437,4 +437,5 @@
 - pkg:nuget/AWSSDK.DataZone@4.0.9.1
 - pkg:nuget/AWSSDK.DataZone@4.0.9.3
 - pkg:nuget/AWSSDK.DataZone@4.1.0
+- pkg:nuget/AWSSDK.DataZone@4.1.100
 - pkg:nuget/AWSSDK.DataZone@4.1.2

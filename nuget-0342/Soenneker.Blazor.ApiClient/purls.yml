@@ -22,6 +22,9 @@
 - pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3436
 - pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3440
 - pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3443
+- pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3445
+- pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3448
+- pkg:nuget/Soenneker.Blazor.ApiClient@11.0.3449
 - pkg:nuget/Soenneker.Blazor.ApiClient@2.1.1
 - pkg:nuget/Soenneker.Blazor.ApiClient@2.1.10
 - pkg:nuget/Soenneker.Blazor.ApiClient@2.1.100
