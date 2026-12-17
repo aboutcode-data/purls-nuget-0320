@@ -2233,3 +2233,4 @@
 - pkg:nuget/PepperDashEssentials@3.2.0-feature-1510-1511-method-results-enum-values.2
 - pkg:nuget/PepperDashEssentials@3.2.0-feature-1510-1511-method-results-enum-values.4
 - pkg:nuget/PepperDashEssentials@3.2.0-feature-declare-control-system-typenames.2
+- pkg:nuget/PepperDashEssentials@3.4.0-feature-EWP-8494-essentials-iot-framework.9
