@@ -37,5 +37,6 @@
 - pkg:nuget/Soenneker.Libraries.Git.Windows@3.0.966
 - pkg:nuget/Soenneker.Libraries.Git.Windows@4.0.1160
 - pkg:nuget/Soenneker.Libraries.Git.Windows@4.0.2
+- pkg:nuget/Soenneker.Libraries.Git.Windows@4.0.211
 - pkg:nuget/Soenneker.Libraries.Git.Windows@4.0.78
 - pkg:nuget/Soenneker.Libraries.Git.Windows@4.0.88
