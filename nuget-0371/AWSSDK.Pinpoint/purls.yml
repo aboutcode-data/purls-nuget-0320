@@ -1253,3 +1253,4 @@
 - pkg:nuget/AWSSDK.Pinpoint@4.0.3.3
 - pkg:nuget/AWSSDK.Pinpoint@4.0.3.8
 - pkg:nuget/AWSSDK.Pinpoint@4.1.0
+- pkg:nuget/AWSSDK.Pinpoint@4.1.100.1
