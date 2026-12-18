@@ -21,6 +21,7 @@
 - pkg:nuget/Chd.Library.Security@8.0.3
 - pkg:nuget/Chd.Library.Security@8.5.1
 - pkg:nuget/Chd.Library.Security@8.5.2
+- pkg:nuget/Chd.Library.Security@8.7.9
 - pkg:nuget/Chd.Library.Security@9.0.0
 - pkg:nuget/Chd.Library.Security@9.0.1
 - pkg:nuget/Chd.Library.Security@9.0.2
