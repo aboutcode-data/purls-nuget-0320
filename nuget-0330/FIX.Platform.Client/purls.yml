@@ -14,6 +14,11 @@
 - pkg:nuget/FIX.Platform.Client@1.14.141-staging
 - pkg:nuget/FIX.Platform.Client@1.14.143-staging
 - pkg:nuget/FIX.Platform.Client@1.14.144-staging
+- pkg:nuget/FIX.Platform.Client@1.14.150-staging
+- pkg:nuget/FIX.Platform.Client@1.14.151
+- pkg:nuget/FIX.Platform.Client@1.14.159-staging
+- pkg:nuget/FIX.Platform.Client@1.14.162-staging
+- pkg:nuget/FIX.Platform.Client@1.14.163
 - pkg:nuget/FIX.Platform.Client@1.14.17-staging
 - pkg:nuget/FIX.Platform.Client@1.14.24-staging
 - pkg:nuget/FIX.Platform.Client@1.14.31
