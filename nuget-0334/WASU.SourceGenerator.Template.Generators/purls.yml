@@ -58,6 +58,7 @@
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.1104.9
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.1111.15
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.1215.10
+- pkg:nuget/WASU.SourceGenerator.Template.Generators@26.1218.9
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.327.16
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.330.13
 - pkg:nuget/WASU.SourceGenerator.Template.Generators@26.811.11
