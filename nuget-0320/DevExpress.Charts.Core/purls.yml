@@ -15,3 +15,4 @@
 - pkg:nuget/DevExpress.Charts.Core@26.1.6
 - pkg:nuget/DevExpress.Charts.Core@26.1.6-pre-26304
 - pkg:nuget/DevExpress.Charts.Core@26.1.7-pre-26325
+- pkg:nuget/DevExpress.Charts.Core@26.2.2-beta
