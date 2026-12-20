@@ -1,6 +1,13 @@
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.175
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.179
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.180
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.189
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.195
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.197
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.201
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.202
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.211
+- pkg:nuget/Soenneker.Extensions.HttpRequestDatas@11.0.213
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@3.0.1
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@3.0.2
 - pkg:nuget/Soenneker.Extensions.HttpRequestDatas@3.0.3
