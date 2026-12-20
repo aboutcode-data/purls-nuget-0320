@@ -4,6 +4,7 @@
 - pkg:nuget/OpenMacroBoard.SDK@0.3.0
 - pkg:nuget/OpenMacroBoard.SDK@0.4.0
 - pkg:nuget/OpenMacroBoard.SDK@1.0.0
+- pkg:nuget/OpenMacroBoard.SDK@11.0.0-beta.2
 - pkg:nuget/OpenMacroBoard.SDK@2.0.0
 - pkg:nuget/OpenMacroBoard.SDK@2.1.0
 - pkg:nuget/OpenMacroBoard.SDK@3.0.0
