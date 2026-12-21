@@ -22,6 +22,7 @@
 - pkg:nuget/Soenneker.Stripe.Subscriptions@11.0.1532
 - pkg:nuget/Soenneker.Stripe.Subscriptions@11.0.1535
 - pkg:nuget/Soenneker.Stripe.Subscriptions@11.0.1537
+- pkg:nuget/Soenneker.Stripe.Subscriptions@11.0.1538
 - pkg:nuget/Soenneker.Stripe.Subscriptions@2.1.1
 - pkg:nuget/Soenneker.Stripe.Subscriptions@2.1.10
 - pkg:nuget/Soenneker.Stripe.Subscriptions@2.1.11
