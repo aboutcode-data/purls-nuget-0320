@@ -6,6 +6,8 @@
 - pkg:nuget/Soenneker.Instantly.Client@11.0.2046
 - pkg:nuget/Soenneker.Instantly.Client@11.0.2050
 - pkg:nuget/Soenneker.Instantly.Client@11.0.2056
+- pkg:nuget/Soenneker.Instantly.Client@11.0.2063
+- pkg:nuget/Soenneker.Instantly.Client@11.0.2065
 - pkg:nuget/Soenneker.Instantly.Client@2.1.1
 - pkg:nuget/Soenneker.Instantly.Client@2.1.10
 - pkg:nuget/Soenneker.Instantly.Client@2.1.100

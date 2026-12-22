@@ -244,6 +244,7 @@
 - pkg:nuget/Soenneker.Queue.Service@11.0.3025
 - pkg:nuget/Soenneker.Queue.Service@11.0.3028
 - pkg:nuget/Soenneker.Queue.Service@11.0.3031
+- pkg:nuget/Soenneker.Queue.Service@11.0.3038
 - pkg:nuget/Soenneker.Queue.Service@2.0.1
 - pkg:nuget/Soenneker.Queue.Service@2.0.2
 - pkg:nuget/Soenneker.Queue.Service@2.0.228
