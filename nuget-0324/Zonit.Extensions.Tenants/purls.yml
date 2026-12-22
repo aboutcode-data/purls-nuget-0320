@@ -10,3 +10,4 @@
 - pkg:nuget/Zonit.Extensions.Tenants@1.0.8
 - pkg:nuget/Zonit.Extensions.Tenants@1.0.9
 - pkg:nuget/Zonit.Extensions.Tenants@10.0.0-preview.23
+- pkg:nuget/Zonit.Extensions.Tenants@11.0.0-preview.4
