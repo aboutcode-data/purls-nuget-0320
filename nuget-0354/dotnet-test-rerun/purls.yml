@@ -64,3 +64,4 @@
 - pkg:nuget/dotnet-test-rerun@3.3.0-alpha.0
 - pkg:nuget/dotnet-test-rerun@4.2.0-alpha.0
 - pkg:nuget/dotnet-test-rerun@4.2.1-pr.373.7
+- pkg:nuget/dotnet-test-rerun@5.2.3-pr.440.67
