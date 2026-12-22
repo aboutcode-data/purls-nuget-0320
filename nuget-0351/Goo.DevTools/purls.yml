@@ -13,6 +13,7 @@
 - pkg:nuget/Goo.DevTools@0.32.10
 - pkg:nuget/Goo.DevTools@0.32.3
 - pkg:nuget/Goo.DevTools@0.32.4
+- pkg:nuget/Goo.DevTools@0.34.1
 - pkg:nuget/Goo.DevTools@0.4.2
 - pkg:nuget/Goo.DevTools@0.7.1
 - pkg:nuget/Goo.DevTools@0.7.15
