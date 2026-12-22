@@ -14,6 +14,7 @@
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@11.0.271
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@11.0.274
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@11.0.276
+- pkg:nuget/Soenneker.OpenApi.Diagnostics@11.0.277
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@3.0.1
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@3.0.10
 - pkg:nuget/Soenneker.OpenApi.Diagnostics@3.0.11
