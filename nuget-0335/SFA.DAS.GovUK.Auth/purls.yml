@@ -46,6 +46,7 @@
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.166-prerelease-3
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.190
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.223-prerelease-3
+- pkg:nuget/SFA.DAS.GovUK.Auth@17.1.225
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.28
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.38
 - pkg:nuget/SFA.DAS.GovUK.Auth@17.1.39
