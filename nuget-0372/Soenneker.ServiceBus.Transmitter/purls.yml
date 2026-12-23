@@ -436,6 +436,7 @@
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@11.0.4144
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@11.0.4148
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@11.0.4150
+- pkg:nuget/Soenneker.ServiceBus.Transmitter@11.0.4160
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@2.0.2
 - pkg:nuget/Soenneker.ServiceBus.Transmitter@2.0.3
