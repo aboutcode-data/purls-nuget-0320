@@ -1262,6 +1262,7 @@
 - pkg:nuget/ActualChat.Api@2.26.562-alpha-g4aa44fbac3
 - pkg:nuget/ActualChat.Api@2.26.584-alpha-gf875c8fe05
 - pkg:nuget/ActualChat.Api@2.26.592-alpha-g82f8a5cd38
+- pkg:nuget/ActualChat.Api@2.26.609-alpha-g78bef5effb
 - pkg:nuget/ActualChat.Api@2.26.67-alpha-gfe8199b94e
 - pkg:nuget/ActualChat.Api@2.26.74-alpha-g115c8aa8f7
 - pkg:nuget/ActualChat.Api@2.3.128-alpha-g53b3951fd7
