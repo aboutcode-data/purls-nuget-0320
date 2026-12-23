@@ -464,6 +464,7 @@
 - pkg:nuget/mzLib@1.0.596
 - pkg:nuget/mzLib@1.0.597
 - pkg:nuget/mzLib@1.0.60
+- pkg:nuget/mzLib@1.0.603
 - pkg:nuget/mzLib@1.0.61
 - pkg:nuget/mzLib@1.0.62
 - pkg:nuget/mzLib@1.0.63
