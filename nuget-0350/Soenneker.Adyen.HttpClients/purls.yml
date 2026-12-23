@@ -9,6 +9,8 @@
 - pkg:nuget/Soenneker.Adyen.HttpClients@11.0.190
 - pkg:nuget/Soenneker.Adyen.HttpClients@11.0.200
 - pkg:nuget/Soenneker.Adyen.HttpClients@11.0.214
+- pkg:nuget/Soenneker.Adyen.HttpClients@11.0.221
+- pkg:nuget/Soenneker.Adyen.HttpClients@11.0.223
 - pkg:nuget/Soenneker.Adyen.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Adyen.HttpClients@4.0.104
 - pkg:nuget/Soenneker.Adyen.HttpClients@4.0.106
