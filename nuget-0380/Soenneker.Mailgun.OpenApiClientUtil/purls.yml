@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@11.0.274
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@11.0.283
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@11.0.285
+- pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@11.0.290
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@4.0.107
 - pkg:nuget/Soenneker.Mailgun.OpenApiClientUtil@4.0.11
