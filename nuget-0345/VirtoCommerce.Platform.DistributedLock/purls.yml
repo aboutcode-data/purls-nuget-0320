@@ -74,6 +74,7 @@
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.1113.0
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.1116.0
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.1122.0
+- pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.1123.0
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.200.0
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.201.0
 - pkg:nuget/VirtoCommerce.Platform.DistributedLock@3.202.0
