@@ -315,3 +315,5 @@
 - pkg:nuget/Xamarin.FaceCore.Basic.iOS@8.5.920-rc
 - pkg:nuget/Xamarin.FaceCore.Basic.iOS@8.6.899-rc
 - pkg:nuget/Xamarin.FaceCore.Basic.iOS@8.6.901-nightly
+- pkg:nuget/Xamarin.FaceCore.Basic.iOS@8.6.926-nightly
+- pkg:nuget/Xamarin.FaceCore.Basic.iOS@8.6.927-rc
