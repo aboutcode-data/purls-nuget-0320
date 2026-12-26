@@ -152,6 +152,7 @@
 - pkg:nuget/StockSharp.Algo@5.0.242
 - pkg:nuget/StockSharp.Algo@5.0.245
 - pkg:nuget/StockSharp.Algo@5.0.246
+- pkg:nuget/StockSharp.Algo@5.0.248
 - pkg:nuget/StockSharp.Algo@5.0.25
 - pkg:nuget/StockSharp.Algo@5.0.26
 - pkg:nuget/StockSharp.Algo@5.0.27
