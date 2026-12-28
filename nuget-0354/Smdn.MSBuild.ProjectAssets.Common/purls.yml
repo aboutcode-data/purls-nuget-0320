@@ -19,3 +19,4 @@
 - pkg:nuget/Smdn.MSBuild.ProjectAssets.Common@1.5.0
 - pkg:nuget/Smdn.MSBuild.ProjectAssets.Common@1.6.0
 - pkg:nuget/Smdn.MSBuild.ProjectAssets.Common@1.6.1
+- pkg:nuget/Smdn.MSBuild.ProjectAssets.Common@1.7.4
