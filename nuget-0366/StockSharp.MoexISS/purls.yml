@@ -65,5 +65,6 @@
 - pkg:nuget/StockSharp.MoexISS@5.0.67
 - pkg:nuget/StockSharp.MoexISS@5.0.68
 - pkg:nuget/StockSharp.MoexISS@5.0.7
+- pkg:nuget/StockSharp.MoexISS@5.0.72
 - pkg:nuget/StockSharp.MoexISS@5.0.8
 - pkg:nuget/StockSharp.MoexISS@5.0.9
