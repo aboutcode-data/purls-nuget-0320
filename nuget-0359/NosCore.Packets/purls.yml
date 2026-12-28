@@ -113,8 +113,15 @@
 - pkg:nuget/NosCore.Packets@7.5.0
 - pkg:nuget/NosCore.Packets@7.6.0
 - pkg:nuget/NosCore.Packets@7.7.0
+- pkg:nuget/NosCore.Packets@70.0.0
+- pkg:nuget/NosCore.Packets@70.2.0
+- pkg:nuget/NosCore.Packets@77.0.0
 - pkg:nuget/NosCore.Packets@8.0.0
 - pkg:nuget/NosCore.Packets@8.1.0
+- pkg:nuget/NosCore.Packets@83.0.0
+- pkg:nuget/NosCore.Packets@84.2.3
+- pkg:nuget/NosCore.Packets@86.0.0
+- pkg:nuget/NosCore.Packets@89.1.0
 - pkg:nuget/NosCore.Packets@9.0.0
 - pkg:nuget/NosCore.Packets@9.0.1
 - pkg:nuget/NosCore.Packets@9.1.0
