@@ -10,3 +10,4 @@
 - pkg:nuget/DataQI.Dapper.FastCrud@1.4.0
 - pkg:nuget/DataQI.Dapper.FastCrud@1.5.0
 - pkg:nuget/DataQI.Dapper.FastCrud@2.0.0-preview
+- pkg:nuget/DataQI.Dapper.FastCrud@4.0.0-preview.2
