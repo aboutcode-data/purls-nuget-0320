@@ -27,6 +27,7 @@
 - pkg:nuget/PostHog.AspNetCore@1.0.8
 - pkg:nuget/PostHog.AspNetCore@2.0.0
 - pkg:nuget/PostHog.AspNetCore@2.0.1
+- pkg:nuget/PostHog.AspNetCore@2.13.1
 - pkg:nuget/PostHog.AspNetCore@2.7.5
 - pkg:nuget/PostHog.AspNetCore@2.8.3
 - pkg:nuget/PostHog.AspNetCore@2.8.4
