@@ -2236,5 +2236,6 @@
 - pkg:nuget/PepperDashEssentials@3.4.0-feature-EWP-8494-essentials-iot-framework.10
 - pkg:nuget/PepperDashEssentials@3.4.0-feature-EWP-8494-essentials-iot-framework.9
 - pkg:nuget/PepperDashEssentials@3.4.1-fix-duplicate-startup-registrations.1
+- pkg:nuget/PepperDashEssentials@3.5.0-feat-mock-behavior-registry-1624.1
 - pkg:nuget/PepperDashEssentials@3.5.0-feat-mock-console-commands-1619.1
 - pkg:nuget/PepperDashEssentials@3.5.0-feature-EWP-8494-essentials-iot-framework.1
