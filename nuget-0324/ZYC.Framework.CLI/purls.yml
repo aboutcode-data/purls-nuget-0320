@@ -2,3 +2,4 @@
 - pkg:nuget/ZYC.Framework.CLI@1.5.3
 - pkg:nuget/ZYC.Framework.CLI@1.5.7
 - pkg:nuget/ZYC.Framework.CLI@1.6.0
+- pkg:nuget/ZYC.Framework.CLI@1.6.9
