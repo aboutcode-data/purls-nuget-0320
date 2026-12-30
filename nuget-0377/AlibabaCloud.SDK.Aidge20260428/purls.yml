@@ -5,3 +5,5 @@
 - pkg:nuget/AlibabaCloud.SDK.Aidge20260428@5.7.1
 - pkg:nuget/AlibabaCloud.SDK.Aidge20260428@5.8.0
 - pkg:nuget/AlibabaCloud.SDK.Aidge20260428@6.0.0
+- pkg:nuget/AlibabaCloud.SDK.Aidge20260428@7.0.0
+- pkg:nuget/AlibabaCloud.SDK.Aidge20260428@7.0.1
