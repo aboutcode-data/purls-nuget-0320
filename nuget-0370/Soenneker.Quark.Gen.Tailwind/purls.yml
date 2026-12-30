@@ -13,6 +13,8 @@
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@11.0.424
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@11.0.440
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@11.0.446
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind@11.0.448
+- pkg:nuget/Soenneker.Quark.Gen.Tailwind@11.0.450
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@4.0.105
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@4.0.113
 - pkg:nuget/Soenneker.Quark.Gen.Tailwind@4.0.114
