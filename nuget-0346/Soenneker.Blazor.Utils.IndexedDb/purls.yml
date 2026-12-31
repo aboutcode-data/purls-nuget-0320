@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@11.0.334
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@11.0.343
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@11.0.347
+- pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@11.0.351
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@4.0.1
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@4.0.102
 - pkg:nuget/Soenneker.Blazor.Utils.IndexedDb@4.0.124
