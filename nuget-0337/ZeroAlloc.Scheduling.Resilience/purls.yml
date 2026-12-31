@@ -12,3 +12,4 @@
 - pkg:nuget/ZeroAlloc.Scheduling.Resilience@2.2.3
 - pkg:nuget/ZeroAlloc.Scheduling.Resilience@2.2.9
 - pkg:nuget/ZeroAlloc.Scheduling.Resilience@2.3.1
+- pkg:nuget/ZeroAlloc.Scheduling.Resilience@3.0.5
