@@ -3,6 +3,7 @@
 - pkg:nuget/Geex.Casbin@10.0.6
 - pkg:nuget/Geex.Casbin@10.0.7
 - pkg:nuget/Geex.Casbin@10.0.9
+- pkg:nuget/Geex.Casbin@11.0.2
 - pkg:nuget/Geex.Casbin@7.0.2
 - pkg:nuget/Geex.Casbin@7.0.3
 - pkg:nuget/Geex.Casbin@7.0.4.3
