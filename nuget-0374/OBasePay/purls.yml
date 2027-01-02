@@ -18,5 +18,9 @@
 - pkg:nuget/OBasePay@27.0.12
 - pkg:nuget/OBasePay@27.0.13
 - pkg:nuget/OBasePay@27.0.22
+- pkg:nuget/OBasePay@27.0.26
 - pkg:nuget/OBasePay@27.0.3
+- pkg:nuget/OBasePay@27.0.33
+- pkg:nuget/OBasePay@27.0.35
+- pkg:nuget/OBasePay@27.0.37
 - pkg:nuget/OBasePay@27.0.5
