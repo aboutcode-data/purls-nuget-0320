@@ -89,6 +89,7 @@
 - pkg:nuget/Bsa.Search.Core@1.4.1
 - pkg:nuget/Bsa.Search.Core@10.0.43
 - pkg:nuget/Bsa.Search.Core@10.0.50
+- pkg:nuget/Bsa.Search.Core@10.0.59
 - pkg:nuget/Bsa.Search.Core@2.0.0
 - pkg:nuget/Bsa.Search.Core@2.0.1
 - pkg:nuget/Bsa.Search.Core@2.0.10
