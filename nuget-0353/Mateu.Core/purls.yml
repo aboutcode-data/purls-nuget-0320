@@ -12,4 +12,5 @@
 - pkg:nuget/Mateu.Core@3.0.0-beta.8
 - pkg:nuget/Mateu.Core@3.0.11
 - pkg:nuget/Mateu.Core@3.0.14
+- pkg:nuget/Mateu.Core@3.12.0
 - pkg:nuget/Mateu.Core@3.6.0
