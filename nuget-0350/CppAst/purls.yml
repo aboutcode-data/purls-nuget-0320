@@ -24,6 +24,7 @@
 - pkg:nuget/CppAst@0.22.0
 - pkg:nuget/CppAst@0.23.0
 - pkg:nuget/CppAst@0.23.1
+- pkg:nuget/CppAst@0.27.0
 - pkg:nuget/CppAst@0.3.0
 - pkg:nuget/CppAst@0.4.0
 - pkg:nuget/CppAst@0.5.0
